@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Recetario</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #fdfaf6;
+            color: #333;
+            margin: 0;
+            padding: 0;
+        }
+
+        header {
+            background-color: #ffd166;
+            color: #333;
+            text-align: center;
+            padding: 2rem 1rem;
+        }
+
+        nav {
+            background-color: #ffb703;
+            display: flex;
+            justify-content: center;
+            gap: 2rem;
+            padding: 1rem;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+
+        nav a:hover {
+            text-decoration: underline;
+            color: #333;
+        }
+
+        section {
+            padding: 3rem;
+            text-align: center;
+        }
+
+        img {
+            max-width: 90%;
+            height: auto;
+            border-radius: 15px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+        }
+
+        h2 {
+            color: #fb8500;
+            margin-bottom: 1rem;
+        }
+
+        footer {
+            background-color: #ffd166;
+            text-align: center;
+            padding: 1rem;
+            font-size: 0.9rem;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Recetario de Cocina</h1>
+    </header>
+
+    <nav>
+        <a href="#filete">Filete</a>
+        <a href="#lasana">Lasaña</a>
+        <a href="#pollo">Pollo con Curry</a>
+        <a href="#tarta">Tarta de Limón</a>
+    </nav>
+
+    <section id="filete">
+        <h2>Filete en Salsa de Vino Tinto</h2>
+        <img src="filete.jpg.jpg" alt="Diagrama de receta de filete en salsa de vino tinto">
+    </section>
+
+    <section id="lasana">
+        <h2>Lasaña de Carne</h2>
+        <img src="lasana.jpg.jpg" alt="Diagrama de receta de lasaña de carne">
+    </section>
+
+    <section id="pollo">
+        <h2>Pollo con Curry y Arroz Basmati</h2>
+        <img src="pollo-curry.jpg.jpg" alt="Diagrama de receta de pollo con curry y arroz basmati">
+    </section>
+
+    <section id="tarta">
+        <h2>Tarta de Limón</h2>
+        <p>Próximamente... 🍋</p>
+    </section>
+
+    <footer>
+        <p>© 2025 Recetario de Cocina — Hecho con amor y buen sazón</p>
+    </footer>
+
+</body>
+</html>
